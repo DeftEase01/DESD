@@ -1,5 +1,3 @@
-# DESD
-deftease’s-survival-datapack-for-minecraft
 # DESD v4.0.1
 
 DeftEase's Survival Datapack · Minecraft Java 1.21.8 · 数据包格式 81
